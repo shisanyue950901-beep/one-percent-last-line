@@ -2,7 +2,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 
 const FINAL_LINE =
-  "1%. I'm dimming. You ignored 20% and 10%, so your 6 a.m. alarm dies with me. Sleep tight.";
+  "I’m down to 1%… take the next right, then follow that guy, he looks local.";
 const MAX_LINE_LENGTH = 160;
 
 if (FINAL_LINE.length === 0 || FINAL_LINE.length >= MAX_LINE_LENGTH) {

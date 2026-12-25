@@ -4,7 +4,7 @@
 
 # One Percent, One Last Line
 
-A tiny deterministic Node.js program that writes a single 110-character final
+A tiny deterministic Node.js program that writes a single 74-character final
 line from a phone at 1% battery to `/output/entry.txt` and prints it to stdout.
 It uses only the Node.js standard library and asserts that the line is non-empty
 and under 160 characters.
